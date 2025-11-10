@@ -1,0 +1,60 @@
+.carousel {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-content {
+  display: flex;
+  gap: 2rem;
+  animation: swipe 25s linear infinite;
+  transform: translateX(0);
+}
+
+@keyframes swipe {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+@media (width >= 580px) {
+  #testimonials {
+    gap: 5rem;
+    align-items: center;
+  }
+
+  #testimonials header p {
+    width: 60%;
+  }
+
+  .carousel {
+    width: 100%;
+  }
+
+  .carousel-card {
+    background: var(--bg-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 18rem;
+    padding: 1.75rem;
+    text-align: center;
+    gap: 1rem;
+  
+    border-radius: 1rem;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: rgba(58,68,78,0.12) 0px 8px 24px;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  
+  .carousel-card:hover {
+    transform: translateY(-4px);
+    box-shadow: rgba(58,68,78,0.18) 0px 12px 28px;
+  }
+  
+}
+.carousel-card > img:first-of-type {
+  width: 80px;
+  height: 80px;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  aspect-ratio: 1 / 1 !important;
+}
